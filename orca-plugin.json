@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "arkts",
+  "name": "HarmonyOS ArkTS",
+  "version": "0.1.0",
+  "description": "Syntax highlighting for HarmonyOS ArkTS (.ets) files.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "ets",
+        "title": "HarmonyOS ArkTS",
+        "scopeName": "source.ets",
+        "path": "syntaxes/grammar.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".ets"
+        ]
+      }
+    ]
+  },
+  "license": "MIT",
+  "repository": "https://github.com/charleypeng/orca-arkts"
+}
