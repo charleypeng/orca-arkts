@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "arkts",
   "name": "HarmonyOS ArkTS",
-  "version": "0.1.0",
-  "description": "Syntax highlighting for HarmonyOS ArkTS (.ets) files.",
+  "version": "0.1.1",
+  "description": "Bring HarmonyOS ArkTS to life in Orca with syntax highlighting for .ets files, including decorators, struct declarations, and TypeScript syntax.",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -23,5 +23,9 @@
     ]
   },
   "license": "MIT",
-  "repository": "https://github.com/charleypeng/orca-arkts"
+  "repository": "https://github.com/charleypeng/orca-arkts",
+  "cover": {
+    "path": "assets/cover.jpg",
+    "alt": "ArkTS syntax highlighting for Orca with a colorful code editor and blue waves"
+  }
 }
